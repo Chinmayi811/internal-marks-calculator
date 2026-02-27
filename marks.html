@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marks Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Marks Entry</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="subjects.html">Subjects</a>
+  <a href="marks.html">Marks Entry</a>
+  <a href="report.html">Reports</a>
+</nav>
+
+<div class="container">
+  <h2>Enter Marks</h2>
+
+  <form id="marksForm">
+
+    <label>Select Student</label>
+    <select id="studentSelect" required></select>
+
+    <label>Select Subject</label>
+    <select id="subjectSelect" required></select>
+
+    <input id="ia1" type="number" placeholder="CIE1 Marks (Max 20)" min="0" max="20">
+    <input id="ia2" type="number" placeholder="CIE2 Marks (Max 20)" min="0" max="20">
+    <input id="assignment" type="number" placeholder="Assignment (Max 10)" min="0" max="10">
+    <input id="attendance" type="number" placeholder="Quiz (Max 5)" min="0" max="5">
+
+    <button type="submit">Save Marks</button>
+  </form>
+
+  <div id="marksMsg"></div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  document.getElementById("marksForm").addEventListener("submit", saveMarks);
+  loadStudentsAndSubjectsForMarks();
+</script>
+
+</body>
+</html>

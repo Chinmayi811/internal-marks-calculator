@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Students</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Students</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="subjects.html">Subjects</a>
+  <a href="marks.html">Marks Entry</a>
+  <a href="report.html">Reports</a>
+</nav>
+
+<div class="container">
+  <h2>Add Student</h2>
+
+<form id="studentForm">
+    <input id="roll_no" placeholder="Roll No (Required)">
+    <input id="student_name" placeholder="Student Name (Required)">
+    <input id="class_name" placeholder="Class (Example: 5A) (Required)">
+    <input id="department" placeholder="Department (Optional)">
+    <button type="submit">Add Student</button>
+  </form>
+
+  <div id="studentMsg"></div>
+
+  <h2 style="margin-top:25px;">Student List</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Class</th>
+        <th>Department</th>
+      </tr>
+    </thead>
+    <tbody id="studentsTableBody"></tbody>
+  </table>
+</div>
+
+<script src="app.js"></script>
+<script>
+  document.getElementById("studentForm").addEventListener("submit", addStudent);
+  loadStudents();
+</script>
+
+</body>
+</html>
